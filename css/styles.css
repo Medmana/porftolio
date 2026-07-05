@@ -3969,7 +3969,16 @@ td:last-child {
     position: relative;
 }
 
+.folio-entries .entry__thumb {
+    width: 100%;
+    aspect-ratio: 1.5;
+    overflow: hidden;
+}
+
 .folio-entries .entry__link img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     vertical-align: bottom;
     transition    : all 0.3s ease-in-out;
     margin        : 0;
